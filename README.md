@@ -80,6 +80,21 @@ SGPA = Total Quality Points / Total Semester Credits
 
 CGPA = Total Quality Points of All Semesters / Total Credits of All Semesters
 
+## 📊 Grade Point Scale
+
+| Grade | Grade Point |
+|-------|-------------|
+| A+    | 4.00        |
+| A     | 3.75        |
+| A-    | 3.50        |
+| B+    | 3.25        |
+| B     | 3.00        |
+| B-    | 2.75        |
+| C+    | 2.50        |
+| C     | 2.25        |
+| D     | 2.00        |
+| F     | 0.00        |
+
 ## 👩‍💻 Developer
 
 **Tasmia**
